@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest:*)",
+      "Read(//c/DATA/code/**)",
+      "Bash(npm install:*)"
+    ],
+    "additionalDirectories": [
+      "C:\\DATA\\code\\shop\\src",
+      "C:\\DATA\\code\\shop"
+    ]
+  }
+}
